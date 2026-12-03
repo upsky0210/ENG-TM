@@ -130,6 +130,7 @@ h2{
 .quiz{background:#e7f7f5;border:2px dashed #5ba89d;box-shadow:3px 3px 0 #c2e8e3}
 .qs p{padding-left:8px;border-left:3px solid #7ec4ba}
 footer{display:flex;justify-content:space-between;border-top:2px dashed #cbbba8;margin-top:9px;padding-top:5px}
+footer.site-credit{justify-content:center;margin-top:22px;padding-top:10px;font-size:12pt;text-align:center}
 .tiles{gap:7px}.tile{position:relative;padding:8px 9px 8px 52px;background:#e5f7ec}
 .icon{position:absolute;top:11px;left:9px;font-size:23pt}.tile p{margin-top:3px}
 .directory{grid-template-columns:repeat(2,1fr);margin-top:16px}

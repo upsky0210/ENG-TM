@@ -133,6 +133,7 @@ h3 { font-size: 16pt; font-family: "LXGW WenKai TC", "Nunito", sans-serif; }
 .practice ol { margin: 2px 0 0; padding-left: 0; list-style-position: inside; gap: 12px; }
 .practice li span { white-space: nowrap; }
 footer { margin-top: 6px; padding-top: 4px; border-top: 2px dashed #cbbba8; color: #7a6558; }
+footer.site-credit { margin-top: 22px; padding-top: 10px; font-size: 12pt; text-align: center; font-weight: 700; }
 @media screen and (max-width: 760px) {
   .sheet { padding: 14px; }
   h1 { font-size: 24pt; }
